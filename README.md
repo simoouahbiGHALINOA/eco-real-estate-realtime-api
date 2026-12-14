@@ -95,3 +95,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-real-estate-realtime-api) | [README](https://github.com/simoouahbiGHALINOA/eco-real-estate-realtime-api#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-real-estate-realtime-api/blob/main/LICENSE.md)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🏗️ Real Estate Realtime Api
+
+**About 🔨:** Strict TypeScript realtime API for bounded real-estate 📡 property and lease observations. | ECO-SYS
+
+🔌 **Website:** [https://simoouahbighalinoa.github.io/eco-real-estate-realtime-api/](https://simoouahbighalinoa.github.io/eco-real-estate-realtime-api/)
+
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🥭
+
+🐙 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
